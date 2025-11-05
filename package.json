@@ -1,0 +1,8 @@
+{
+  "name": "multistage-app",
+  "version": "1.0",
+  "scripts": {
+    "build": "echo 'Building app...' && mkdir -p build && echo '<h2>Docker Multi-Stage Build with GIT Working!</h2>' > build/index.html",
+    "test": "echo 'Running tests...' && exit 0"
+  }
+}
